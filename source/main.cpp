@@ -15,7 +15,6 @@ public:
 		else sprintf(toPrint, "Choose device.\n");
 		s32 total_out = 0;
 		SetSysBluetoothDevicesSettings devices[0x20] = {0};
-		setsysGetBluetoothDevicesSettings(&total_out, devices, 0x20);
 		if (R_SUCCEEDED(setsysGetBluetoothDevicesSettings(&total_out, devices, 0x20))) {
 			for (s32 i = 0; i < total_out; i++) {
 				union {
